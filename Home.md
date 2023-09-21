@@ -68,6 +68,8 @@ The course briefly introduces students to programming, and then to data processi
 * You can form groups of 2 or 3
 * We will do an individual oral examination based on your project and your assignments
 
+> __Both the assignments and the project are mandatory to do the exam__
+
 ### Project description
 - Consider the **Titanic** dataset available in our [dataset folder](https://github.com/EMbeDS-education/Programming4EconomicsAndFinance/wiki/Datasets) with a **description**
   - Or contact us if you want to propose a dataset of interest for your research.
