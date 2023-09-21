@@ -24,7 +24,6 @@ The course briefly introduces students to programming, and then to data processi
 - __Part 2__: Then, it builds the necessary toolset by introducing popular Python libraries for data manipulation/visualization (NumPy, Pandas), applied to concrete applications (Yahoo! Finance stock prices, COVID). 
 - __Part 3__: The toolset is then expanded (Scikit-Learn, Seaborn) and applied to a more complex case study about classification.
 
-> __Dates and times are purely indicative to get an idea of the structure pace__
 
 **Part 1: We get introduced to programming and Python**
 - Course opening, introduction to programming
