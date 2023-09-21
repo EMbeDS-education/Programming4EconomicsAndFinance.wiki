@@ -18,6 +18,22 @@ Use the right-sidebar to
 
 **Duration**: 21h, September-November 2023 - [Calendar available here](https://calendar.google.com/calendar/u/0/embed?src=t9085fnf0ff4lppr0uolp3ohg8@group.calendar.google.com&ctz=Europe/Rome)
 
+| Class| Day  | Date   | Time  | Topic   |   | Location |
+|---|---|---|---|---|---|---|
+| 1 | MON | 27/09/23  | 14:00-15:30  | Introduction to course <br> Introduction to programming 1  |      Sede centrale, Aula 10 |
+| 2 | TUE | 02/10/23  | 16:00-17:30  | Introduction to programming 2 <br> Application to economic ABM  |  Sede centrale, Aula 10 |
+| 3 | FRI | 04/10/23  | 14:00-15:30  | Numpy  <br> Application to Financial data and COVID-19  | Sede centrale, Aula 10 |
+| 4 | TUE | 11/10/23  | 14:00-15:30  | Pandas 1 <br> Application to Financial data and COVID-19  |  Palazzo Toscanelli, Aula 1 |
+| 5 | FRI | 18/10/23  | 14:00-15:30  | Pandas 2 <br> Application to Financial data and COVID-19 |  Sede centrale, Aula 10 |
+| 6 | TUE | 25/10/23  | 14:00-15:30  | Exploratory data analysis  |  Sede centrale, Aula 10 |
+| 7 | MON | 08/11/23  | 14:00-15:30  | Exploratory data analysis 2 <br> Unsupervised learning  |  Sede centrale, Aula 10 |
+| 8 | MON | 15/11/23  | 14:00-15:30  | Unsupervised learning 2  |  Sede centrale, Aula 10 |
+| 9 | MON | 22/11/23  | 14:00-15:30  | Supervised learning  |  Sede centrale, Aula 10 |
+| 10 | MON | 29/11/23  | 14:00-16:15  | Supervised learning <br> Course closing  |  Sede centrale, Aula 10 |
+
+
+
+
 ### Brief course description
 The course briefly introduces students to programming, and then to data processing and Machine learning in Python. It will include applications to economics and finance:
 - __Part 1__: We first briefly cover topics related to _good object-oriented programming_ in Python with applications to economic agent-based models of financial markets
