@@ -75,7 +75,7 @@ The course briefly introduces students to programming, and then to data processi
   - 14 properties/attributes
   - 1 target variable on the survival of the passenger
 - Your task is to analyze this dataset in the lines of what done during the course
-  - The final goal is to **obtain a classifier able to predict the survival probability of a hypotethical passenger**
+  - The final goal is to **obtain a classifier able to predict the survival probability of a hypothetical passenger**
   - BEWARE: 
     - Try first to understand the data. Read the provided description. 
     - You should prepare and submit a [jupyterLab notebook](https://jupyterlab.readthedocs.io/en/stable/) or a link to a Google Colab ([![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/notebooks/intro.ipynb)) containing your analysis
