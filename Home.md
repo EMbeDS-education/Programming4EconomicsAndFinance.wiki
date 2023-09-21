@@ -18,7 +18,7 @@ Use the right-sidebar to
 
 **Duration**: 21h, September-November 2023 - [Calendar available here](https://calendar.google.com/calendar/u/0/embed?src=t9085fnf0ff4lppr0uolp3ohg8@group.calendar.google.com&ctz=Europe/Rome)
 
-| Class| Day  | Date   | Time  | Topic   |   | Location |
+| Class| Day  | Date   | Time  | Topic   |   Location |
 |---|---|---|---|---|---|---|
 | 1 | MON | 27/09/23  | 14:00-15:30  | Introduction to course <br> Introduction to programming 1  |      Sede centrale, Aula 10 |
 | 2 | TUE | 02/10/23  | 16:00-17:30  | Introduction to programming 2 <br> Application to economic ABM  |  Sede centrale, Aula 10 |
