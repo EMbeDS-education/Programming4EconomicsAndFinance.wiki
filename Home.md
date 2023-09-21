@@ -29,7 +29,7 @@ Use the right-sidebar to
 | 7 | MON | 08/11/23  | 14:00-15:30  | Exploratory data analysis 2 <br> Unsupervised learning  |  Sede centrale, Aula 10 |
 | 8 | MON | 15/11/23  | 14:00-15:30  | Unsupervised learning 2  |  Sede centrale, Aula 10 |
 | 9 | MON | 22/11/23  | 14:00-15:30  | Supervised learning  |  Sede centrale, Aula 10 |
-| 10 | MON | 29/11/23  | 14:00-16:15  | Supervised learning <br> Course closing  |  Sede centrale, Aula 10 |
+| 10 | MON | 29/11/23  | 14:00-16:15  | Supervised learning 2<br> Course closing  |  Sede centrale, Aula 10 |
 
 
 
