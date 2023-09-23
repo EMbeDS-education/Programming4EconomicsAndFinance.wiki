@@ -48,7 +48,7 @@ The course briefly introduces students to programming, and then to data processi
   - When
     - Classes 1-2
   - Topics
-    - JupyterLab/Google-Colab, Python
+    - JupyterLab/Google-Colab, Python, _good_ programming
 
 **Part 2: _We build our toolset_**
 - Advanced Libraries for data manipulation/visualization
