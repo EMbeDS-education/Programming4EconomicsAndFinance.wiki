@@ -20,16 +20,16 @@ Use the right-sidebar to
 
 | Class| Day  | Date   | Time  | Topic (may change according to pace of classes)   |   Location |
 |---|---|---|---|---|---|
-| 1 | MON | 27/09/23  | 14:00-15:30  | Introduction to course <br> Introduction to programming 1  |      Sede centrale, Aula 10 |
-| 2 | TUE | 02/10/23  | 16:00-17:30  | Introduction to programming 2 <br> Application to economic ABM  |  Sede centrale, Aula 10 |
-| 3 | FRI | 04/10/23  | 14:00-15:30  | Numpy  <br> Application to Financial data and COVID-19  | Sede centrale, Aula 10 |
-| 4 | TUE | 11/10/23  | 14:00-15:30  | Pandas 1 <br> Application to Financial data and COVID-19  |  Palazzo Toscanelli, Aula 1 |
-| 5 | FRI | 18/10/23  | 14:00-15:30  | Pandas 2 <br> Application to Financial data and COVID-19 |  Sede centrale, Aula 10 |
-| 6 | TUE | 25/10/23  | 14:00-15:30  | Exploratory data analysis  |  Sede centrale, Aula 10 |
-| 7 | MON | 08/11/23  | 14:00-15:30  | Exploratory data analysis 2 <br> Unsupervised learning  |  Sede centrale, Aula 10 |
-| 8 | MON | 15/11/23  | 14:00-15:30  | Unsupervised learning 2  |  Sede centrale, Aula 10 |
-| 9 | MON | 22/11/23  | 14:00-15:30  | Supervised learning  |  Sede centrale, Aula 10 |
-| 10 | MON | 29/11/23  | 14:00-16:15  | Supervised learning 2<br> Course closing  |  Sede centrale, Aula 10 |
+| 1 | WED | 27/09/23  | 14:00-15:30  | Introduction to course <br> Introduction to programming 1  |      Sede centrale, Aula 10 |
+| 2 | MON | 02/10/23  | 16:00-17:30  | Introduction to programming 2 <br> Application to economic ABM  |  Sede centrale, Aula 10 |
+| 3 | WED | 04/10/23  | 14:00-15:30  | Numpy  <br> Application to Financial data and COVID-19  | Sede centrale, Aula 10 |
+| 4 | WED | 11/10/23  | 14:00-15:30  | Pandas 1 <br> Application to Financial data and COVID-19  |  Palazzo Toscanelli, Aula 1 |
+| 5 | WED | 18/10/23  | 14:00-15:30  | Pandas 2 <br> Application to Financial data and COVID-19 |  Sede centrale, Aula 10 |
+| 6 | WED | 25/10/23  | 14:00-15:30  | Exploratory data analysis  |  Sede centrale, Aula 10 |
+| 7 | WED | 08/11/23  | 14:00-15:30  | Exploratory data analysis 2 <br> Unsupervised learning  |  Sede centrale, Aula 10 |
+| 8 | WED | 15/11/23  | 14:00-15:30  | Unsupervised learning 2  |  Sede centrale, Aula 10 |
+| 9 | WED | 22/11/23  | 14:00-15:30  | Supervised learning  |  Sede centrale, Aula 10 |
+| 10 | WED | 29/11/23  | 14:00-16:15  | Supervised learning 2<br> Course closing  |  Sede centrale, Aula 10 |
 > Note: we created this table using Markdown. <br/>
 > [There are also online table generators](https://www.tablesgenerator.com/markdown_tables)
 
