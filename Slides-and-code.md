@@ -8,6 +8,10 @@
 P2_NumPy_Pandas
 - [Advanced Python libraries for data manipulation/visualization](https://github.com/EMbeDS-education/Programming4EconomicsAndFinance/blob/main/jupyter/jupyterNotebooks/P2_NumPy_Pandas.ipynb)
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/Programming4EconomicsAndFinance/blob/main/jupyter/jupyterNotebooks/P2_NumPy_Pandas.ipynb)
+- [EDA on Titanic dataset](https://github.com/EMbeDS-education/Programming4EconomicsAndFinance/blob/main/jupyter/jupyterNotebooks/P3_00Titanic_EDA.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/Programming4EconomicsAndFinance/blob/main/jupyter/jupyterNotebooks/P3_00Titanic_EDA.ipynb)
   - Assignments [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/Programming4EconomicsAndFinance/blob/main/jupyter/jupyterNotebooks/assignments/P2_NumPy_Assignments.ipynb)
 
 ## Part 3
+- [Project description](https://github.com/EMbeDS-education/Programming4EconomicsAndFinance/blob/main/jupyter/jupyterNotebooks/P3_00Project_Description.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/Programming4EconomicsAndFinance/blob/main/jupyter/jupyterNotebooks/P3_00Project_Description.ipynb)
