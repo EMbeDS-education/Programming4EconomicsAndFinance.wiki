@@ -15,5 +15,5 @@ P2_NumPy_Pandas
 ## Part 3
 - [Project description](https://github.com/EMbeDS-education/Programming4EconomicsAndFinance/blob/main/jupyter/jupyterNotebooks/P3_00Project_Description.ipynb)
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/Programming4EconomicsAndFinance/blob/main/jupyter/jupyterNotebooks/P3_00Project_Description.ipynb)
--[Preprocessing & Exploratory data analysis](https://github.com/EMbeDS-education/Programming4EconomicsAndFinance/blob/main/jupyter/jupyterNotebooks/P3_01BreastCancer_Preprocessing.ipynb)
+- [Preprocessing & Exploratory data analysis](https://github.com/EMbeDS-education/Programming4EconomicsAndFinance/blob/main/jupyter/jupyterNotebooks/P3_01BreastCancer_Preprocessing.ipynb)
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/Programming4EconomicsAndFinance/blob/main/jupyter/jupyterNotebooks/P3_01BreastCancer_Preprocessing.ipynb)
