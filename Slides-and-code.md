@@ -19,4 +19,5 @@ P2_NumPy_Pandas
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/Programming4EconomicsAndFinance/blob/main/jupyter/jupyterNotebooks/P3_01BreastCancer_Preprocessing.ipynb)
 - [Unsupervised learning](https://github.com/EMbeDS-education/Programming4EconomicsAndFinance/blob/main/jupyter/jupyterNotebooks/P3_02BreastCancer_Unsupervised.ipynb)
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/Programming4EconomicsAndFinance/blob/main/jupyter/jupyterNotebooks/P3_02BreastCancer_Unsupervised.ipynb)
+- [Supervised learning](https://github.com/EMbeDS-education/Programming4EconomicsAndFinance/blob/main/jupyter/jupyterNotebooks/P3_03BreastCancer_Supervised.ipynb)
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/Programming4EconomicsAndFinance/blob/main/jupyter/jupyterNotebooks/P3_03BreastCancer_Supervised.ipynb)
