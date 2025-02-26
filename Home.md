@@ -1,4 +1,4 @@
-This website collects material for the course **Introduction to Programming and Data Processing in Python** 
+This website collects material for the course **Programming for economics and finance** 
 - held on A.Y. 2023/2024 by Andrea Vandin
 - for the second year of the LM in Economics UNIPI-SSSA, Pisa, Italy
 
