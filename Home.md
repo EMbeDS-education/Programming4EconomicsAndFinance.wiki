@@ -75,7 +75,7 @@ The course briefly introduces students to programming, and then to data processi
 
 ## How are we going to evaluate you?
 
-### Oral examination based on coding assignments and a group project report
+__Oral examination based on coding assignments and a group project report__
 
 
 * You will be given some simple coding assignments to be solved online
